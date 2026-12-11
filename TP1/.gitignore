@@ -1,0 +1,9 @@
+postman/environments/
+postman/globals/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
